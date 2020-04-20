@@ -1,1 +1,1 @@
-Welcome to the SIMKESKhanza-FKTP wiki!
+Selamat Datang di Wiki SIMKESKhanza-FKTP
